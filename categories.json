@@ -1,0 +1,134 @@
+{
+  "cybersecurity": {
+    "nome": "Cybersecurity & Hacking",
+    "icone": "🔒",
+    "keywords": [
+      "hack", "hacking", "pentest", "penetration", "ctf", "capture the flag",
+      "injection", "sql injection", "xss", "csrf", "rce", "lfi", "rfi",
+      "exploit", "exploiting", "exploits", "payload", "reverse shell",
+      "kali", "metasploit", "burp", "burp suite", "nmap", "sqlmap",
+      "bypass", "vulnerability", "vulnerabilidade", "vuln", "0day", "zero day",
+      "recon", "reconnaissance", "osint", "footprinting",
+      "web hacking", "web pentest", "bug bounty", "red team", "blue team",
+      "malware", "ransomware", "virus", "trojan", "rootkit",
+      "cipher", "crypto", "criptografia", "ssl", "tls", "certificate",
+      "firewall", "ids", "ips", "siem", "deface", "shell", "backdoor",
+      "privilege escalation", "escalonamento", "post exploitation",
+      "network scan", "port scan", "fuzzing", "fuzz", "brute force",
+      "password crack", "hash", "hashcat", "john the ripper",
+      "subdomain", "enumeration", "enumeração", "directory traversal",
+      "wireshark", "tcpdump", "packet", "sniff", "mitm",
+      "ethical hacking", "hacker ético", "invasão", "teste de invasão",
+      "segurança", "security", "cibersegurança", "cybersecurity",
+      "waf", "bypass waf", "token hijack", "session", "cookie",
+      "phishing", "social engineering", "engenharia social"
+    ]
+  },
+  "linux": {
+    "nome": "Linux & Terminal",
+    "icone": "🐧",
+    "keywords": [
+      "linux", "ubuntu", "debian", "fedora", "arch", "manjaro", "mint",
+      "kali linux", "parrot", "blackarch", "centos", "rhel",
+      "bash", "shell script", "zsh", "fish", "terminal",
+      "comando", "command", "chmod", "chown", "sudo", "root",
+      "systemd", "service", "daemon", "cron", "cronjob",
+      "apt", "apt-get", "yum", "dnf", "pacman", "pip",
+      "grep", "awk", "sed", "find", "ls", "cat", "chmod",
+      "ssh", "scp", "rsync", "wget", "curl",
+      "kernel", "módulo", "module", "driver",
+      "docker", "container", "podman",
+      "vim", "nano", "emacs", "text editor",
+      "filesystem", "partition", "mount", "fstab",
+      "network", "ifconfig", "ip addr", "netstat", "ss",
+      "processo", "process", "kill", "ps aux", "top", "htop",
+      "compila", "compile", "gcc", "make", "cmake",
+      "linux essentials", "lpic", "comptia linux"
+    ]
+  },
+  "cursos": {
+    "nome": "Cursos & Tutoriais",
+    "icone": "📚",
+    "keywords": [
+      "curso", "course", "aula", "tutorial", "lesson", "lecture",
+      "grátis", "gratuito", "free", "download", "baixar",
+      "certificação", "certification", "certificado", "certificate",
+      "udemy", "coursera", "alura", "dio", "rocketseat",
+      "bootcamp", "workshop", "webinar", "mentoria",
+      "aprenda", "learn", "ensina", "teach",
+      "material", "apostila", "ebook", "pdf", "livro", "book",
+      "vídeo", "video", "playlist", "serie",
+      "exercício", "exercise", "lab", "laboratório", "prática",
+      "compTIA", "cisco", "microsoft", "aws", "gcp", "azure",
+      "ccna", "ccnp", "ceh", "oscp", "ejpt", "eJPT",
+      "formação", "formation", "treinamento", "training",
+      "iniciante", "beginner", "avançado", "advanced",
+      "passo a passo", "step by step", "guia", "guide",
+      "hack the box", "tryhackme", "htb", "thm", "picoctf",
+      "desafio", "challenge", "room", "machine"
+    ]
+  },
+  "ia_ferramentas": {
+    "nome": "IA & Ferramentas",
+    "icone": "🤖",
+    "keywords": [
+      "chatgpt", "gpt", "gpt-4", "gpt4", "openai",
+      "claude", "anthropic", "gemini", "bard",
+      "llm", "large language model", "ia", "ai", "artificial intelligence",
+      "inteligência artificial", "machine learning", "deep learning",
+      "prompt", "prompt engineering", "jailbreak",
+      "midjourney", "dall-e", "stable diffusion", "comfyui",
+      "automação", "automation", "bot", "script",
+      "python", "javascript", "api",
+      "n8n", "make", "zapier", "integração",
+      "ferramenta", "tool", "software", "programa", "app",
+      "extensão", "extension", "plugin", "addon",
+      "produtividade", "productivity", "workflow",
+      "nano banana", "lovable", "replit", "cursor",
+      "copilot", "github copilot", "tabnine",
+      "regex", "expressão regular", "parser",
+      "scraper", "scraping", "crawler", "webscraping",
+      "api key", "token", "webhook", "endpoint"
+    ]
+  },
+  "investimentos": {
+    "nome": "Investimentos & Finanças",
+    "icone": "💰",
+    "keywords": [
+      "investimento", "investment", "investir", "invest",
+      "cripto", "crypto", "bitcoin", "btc", "ethereum", "eth",
+      "altcoin", "token", "defi", "nft", "blockchain",
+      "trade", "trading", "trader", "forex", "câmbio",
+      "bolsa", "ação", "stock", "mercado", "market",
+      "renda", "income", "lucro", "profit", "retorno",
+      "carteira", "portfolio", "wallet",
+      "binance", "coinbase", "kraken", "bybit",
+      "análise técnica", "technical analysis", "gráfico", "chart",
+      "bull", "bear", "pump", "dump", "altseason",
+      "financeiro", "financial", "dinheiro", "money",
+      "passiva", "passive", "renda passiva",
+      "dropshipping", "afiliado", "affiliate", "monetizar",
+      "empreendimento", "negócio", "business", "startup"
+    ]
+  },
+  "programacao": {
+    "nome": "Programação & Dev",
+    "icone": "💻",
+    "keywords": [
+      "python", "javascript", "typescript", "java", "c++", "c#", "rust", "go",
+      "código", "code", "programação", "programming", "dev", "developer",
+      "github", "git", "repositório", "repository", "clone",
+      "framework", "library", "biblioteca", "package",
+      "react", "vue", "angular", "nextjs", "nodejs",
+      "django", "flask", "fastapi", "express",
+      "database", "banco de dados", "sql", "nosql", "mongodb", "postgres",
+      "api", "rest", "graphql", "microservices",
+      "docker", "kubernetes", "devops", "ci/cd",
+      "html", "css", "frontend", "backend", "fullstack",
+      "debug", "depurar", "erro", "bug", "fix",
+      "algoritmo", "algorithm", "estrutura de dados", "data structure",
+      "deploy", "hospedagem", "hosting", "servidor", "server",
+      "open source", "código aberto"
+    ]
+  }
+}

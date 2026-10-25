@@ -1,0 +1,22 @@
+# Credenciais
+.env
+*.session
+*.session-journal
+
+# Dados coletados (privados)
+dados_locais/
+meus_chats.txt
+monitored_chats.txt
+collector.log
+*.log
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# Sistema
+.DS_Store
+Thumbs.db
